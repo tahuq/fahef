@@ -1,0 +1,4 @@
+[project]
+name = "fahef"
+version = "0.1.0"
+description = "Plural rules checks for locale identifiers (python, single file, no dependencies)"
